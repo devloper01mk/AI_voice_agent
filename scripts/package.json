@@ -1,0 +1,19 @@
+{
+  "name": "@workspace/scripts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "hello": "tsx ./src/hello.ts",
+    "probe-sarvam-stt": "tsx ./src/probe-sarvam-stt.ts",
+    "voice-acceptance-test": "tsx ./src/voice-acceptance-test.ts",
+    "voice-acceptance-stub": "tsx ./src/voice-acceptance-stub.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "@types/ws": "^8.18.1",
+    "tsx": "catalog:",
+    "ws": "^8.20.0"
+  }
+}
